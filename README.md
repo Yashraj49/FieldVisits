@@ -38,7 +38,3 @@ The SwiftUI views bind to one observable view model per screen. `VisitFormViewMo
 ## Interface
 
 The primary visit action uses SwiftUI’s Liquid Glass button style in a bottom safe area bar. The visit form uses the system’s modal toolbar for Cancel and Save. The list and form use standard surfaces for reading and editing.
-
-## Next steps
-
-Replace the stub with an authenticated, idempotent API keyed by visit ID, add exponential backoff and connectivity awareness, and use a background task for retries when the app is suspended. Add migration and recovery for the local store, plus photo capture if needed.
