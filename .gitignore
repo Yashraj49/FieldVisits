@@ -1,0 +1,9 @@
+#
+#  .gitignore
+#  FieldVisits
+#
+#  Created by Yashraj Jadhav on 17/12/2026.
+#
+.DS_Store
+DerivedData/
+xcuserdata/

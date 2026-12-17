@@ -1,0 +1,44 @@
+#
+#  project.yml
+#  FieldVisits
+#
+#  Created by Yashraj Jadhav on 17/12/2026.
+#
+name: FieldVisits
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: '27.0'
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  FieldVisits:
+    type: application
+    platform: iOS
+    sources: [FieldVisits]
+    settings:
+      base:
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: QR233K8R9C
+        PRODUCT_BUNDLE_IDENTIFIER: com.yashraj.FieldVisits
+        INFOPLIST_KEY_CFBundleDisplayName: Field Visits
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+  FieldVisitsTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [FieldVisitsTests]
+    dependencies:
+      - target: FieldVisits
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.FieldVisitsTests
+schemes:
+  FieldVisits:
+    build:
+      targets:
+        FieldVisits: all
+        FieldVisitsTests: [test]
+    test:
+      targets: [FieldVisitsTests]
